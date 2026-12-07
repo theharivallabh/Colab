@@ -1,0 +1,10 @@
+ipykernel
+pandas
+numpy
+openai
+torch
+tensorflow
+scikeras
+scikit-learn
+gradio
+streamlit
